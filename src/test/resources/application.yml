@@ -1,0 +1,10 @@
+#db
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    username: test
+    password: testpass
+  jpa:
+    hibernate:
+      ddl-auto: create-drop # создает с нуля и удаляет после завершения
+    show-sql: true #вывод SQL-запросов в консоль
